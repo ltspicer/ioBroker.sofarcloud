@@ -40,7 +40,7 @@
     "@iobroker/testing": "^6.3.4",
     "@tsconfig/node22": "^22.0.7",
     "@types/node": "^22.20.7",
-    "baseline-browser-mapping": "^2.11.38",
+    "baseline-browser-mapping": "^2.11.42",
     "typescript": "~6.0.3"
   },
   "overrides": {
