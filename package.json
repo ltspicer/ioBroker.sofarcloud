@@ -39,7 +39,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.4",
     "@tsconfig/node22": "^22.0.8",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "baseline-browser-mapping": "^2.11.44",
     "typescript": "~6.0.3"
   },
