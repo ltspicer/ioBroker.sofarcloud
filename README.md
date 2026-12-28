@@ -26,6 +26,11 @@ The received data can also be saved as JSON (sofar_realtime.json).
 
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+
+- Station ID is fixed because Sofarcloud servers transmit it differently
+
 ### 3.4.3 (2026-06-12)
 
 - changed setTimeout to this.setTimeout

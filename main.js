@@ -387,7 +387,12 @@ class SofarCloud extends utils.Adapter {
                 const url_detail = `${URL}device/stationInfo/selectStationDetail?stationId=${station_id}`;
                 const resp_detail = await axios.post(url_detail, {}, { headers });
                 if (resp_detail.data && resp_detail.data.data && resp_detail.data.data.stationRealTimeVo) {
-                    allRealtime.push(resp_detail.data.data.stationRealTimeVo);
+                    // The realtime payload may omit its station ID. Keep the ID from
+                    // the station list so datapoints are created under that station.
+                    allRealtime.push({
+                        ...resp_detail.data.data.stationRealTimeVo,
+                        id: station_id,
+                    });
                 }
             }
 
