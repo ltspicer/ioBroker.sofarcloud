@@ -26,8 +26,7 @@ The received data can also be saved as JSON (sofar_realtime.json).
 
 
 ## Changelog
-
-### **WORK IN PROGRESS**
+### 3.4.4 (2026-12-28)
 
 - Station ID is fixed because Sofarcloud servers transmit it differently
 
@@ -46,10 +45,6 @@ The received data can also be saved as JSON (sofar_realtime.json).
 ### 3.4.0 (2026-04-06)
 
 - node > 20
-
-### 3.3.0 (2026-01-28)
-
-- Better Admin menu
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

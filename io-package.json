@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "sofarcloud",
-    "version": "3.4.3",
+    "version": "3.4.4",
     "news": {
+      "3.4.4": {
+        "en": "Station ID is fixed because Sofarcloud servers transmit it differently",
+        "de": "Stations-ID ist fix, weil Sofarcloud-Server sie anders übertragen",
+        "ru": "Идентификатор станции фиксирован, потому что серверы Sofarcloud передают его по-разному",
+        "pt": "O ID da estação é fixo porque os servidores Sofarcloud o transmitem",
+        "nl": "De stations-ID is opgelost omdat de servers van Sofarcloud het anders verzenden",
+        "fr": "L'ID de la station est fixe car les serveurs Sofarcloud le transmettent différemment",
+        "it": "L'ID stazione è fisso perché i server Sofarcloud lo trasmettono",
+        "es": "El ID de estación es fijo porque los servidores de Sofarcloud lo transmiten diferente",
+        "pl": "Identyfikator stacji jest naprawiony, ponieważ serwery Sofarcloud przesyłają go inaczej",
+        "uk": "Ідентифікатор станції виправлено, оскільки сервери Sofarcloud передають його по-різному",
+        "zh-cn": "站点 ID 是固定的，因为 Sofarcloud 服务器的传输方式不同"
+      },
       "3.4.3": {
         "en": "changed setTimeout to this.setTimeout",
         "de": "Ich habe setTimeout in this.setTimeout geändert.",
@@ -80,19 +93,6 @@
         "pl": "Komunikat \"Nieprawidłowy identyfikator stacji\" jako ostrzeżenie zamiast informacji\n\"Start cloud query after\"... jako info zamiast debug",
         "uk": "Повідомлення про внесення змін до деяких відомостей про станцію\n\"Зірка хмари після...\" як інформація замість debug",
         "zh-cn": "\"无效站ID\"信息作为警告而不是信息\n作为信息而不是调试"
-      },
-      "3.2.6": {
-        "en": "station_id.length < 9 instead 18\ndelay up to 177s",
-        "de": "station_id.length < 9 statt 18\nverzögerung bis 177",
-        "ru": "station_id.length < 9 вместо 18\nзадержка до 177",
-        "pt": "station_id.length < 9 em vez disso 18\natraso até 177s",
-        "nl": "station_id.lengte < 9 in plaats van 18\nvertraging tot 177s",
-        "fr": "station_id. longueur < 9 au lieu de 18\nretard jusqu'à 177s",
-        "it": "station_id.length < 9 invece 18\nritardo fino a 177",
-        "es": "station_id.length\nretraso hasta 177",
-        "pl": "station _ id.length < 9 zamiast 18\nopóźnienie do 177s",
-        "uk": "станція_id. довжина < 9 замість 18\nзатримка до 177s",
-        "zh-cn": "长度 < 9 改为 18\n延迟最多177次"
       }
     },
     "titleLang": {
